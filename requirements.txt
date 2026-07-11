@@ -1,0 +1,10 @@
+SpeechRecognition
+pyttsx3
+ollama
+PyAutoGUI
+Pillow
+winrt-Windows.Media.Ocr
+winrt-Windows.Storage.Streams
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Foundation
+PyAudio
